@@ -30,3 +30,9 @@ O.*/
 *.log
 .*.swp
 .DS_Store
+
+# SLAC files
+RELEASE_SITE
+compile_commands.json
+/.cache/
+!/configure/*.local
